@@ -31,7 +31,7 @@ window.SITE_CONFIG = {
     registrationForm: "https://docs.google.com/forms/d/e/1FAIpQLScUfC_euI_HjzbfOx9DgTEDQSOH7WdnMllYwfx1VdtYy3a0bQ/viewform", // Google Form for registration
     instagram: "https://www.instagram.com/mahatma_jotirao_phule_cricket_/", // Instagram page
     mapEmbed: "",         // optional: Google Maps → Share → "Embed a map" → copy only the src="..." URL
-    mapLink: "",          // optional: Google Maps share link (leave "" to auto-generate from venue)
+    mapLink: "https://www.google.com/maps/place/Kridabhumi+-+The+Multisports+Turf/@19.997869,73.8087854,16z/data=!4m6!3m5!1s0x3bddebec5a4252c9:0x7202127a9d820b53!8m2!3d19.997869!4d73.8087854!16s%2Fg%2F11mqvq13d7", // Google Maps link for the venue (leave "" to auto-generate from venue)
   },
 
   /* ---------- Contact ---------- */
@@ -88,13 +88,13 @@ window.SITE_CONFIG = {
     },
 
     venue: {
-      name: { mr: "क्रीडाधाम प्रीमियम मल्टीस्पोर्ट क्लब", en: "Kridadham Premium Multisport Club" },
+      name: { mr: "क्रीडाभूमी टर्फ", en: "Kridabhumi Turf" },
       address: {
-        mr: "जायभावे फार्म, गुरु गोविंद सिंग कॉलेजजवळ, इंदिरा नगर, नाशिक",
-        en: "Jaybhave Farm, Near Guru Gobind Singh College, Indira Nagar, Nashik",
+        mr: "तिग्रानिया रोड, मारुती वेफर्सच्या मागे, द्वारका, नाशिक",
+        en: "Tigrania Road, behind Maruti Wafers, Dwarka, Nashik",
       },
       city: { mr: "नाशिक", en: "Nashik" },
-      mapQuery: "Kridadham Premium Multisport Club, Indira Nagar, Nashik", // used for the embedded map
+      mapQuery: "Kridabhumi - The Multisports Turf, Nashik", // used for the embedded map
     },
 
     // ⚠ PLEASE REVIEW: well-known lines from Mahatma Phule's writings.
